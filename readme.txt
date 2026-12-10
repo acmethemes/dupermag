@@ -31,17 +31,7 @@ The exceptions to license are as follows:
 
 == Screenshots ==
 
- All from Pixabay CC0 Public Domain
 
-* https://pixabay.com/en/beauty-woman-portrait-face-hair-1319951/
-* https://pixabay.com/en/sports-car-vehicle-transportation-1317645/
-* https://pixabay.com/en/american-football-sport-competition-63109/
-* https://pixabay.com/en/antique-car-vintage-auto-vehicle-662203/
-* https://pixabay.com/en/music-violin-women-retouch-note-1405097/
-* https://pixabay.com/en/baseball-player-shortstop-infield-1045263/
-* https://pixabay.com/en/person-outside-grass-sport-ball-1284011/
-* https://pixabay.com/en/cyclists-nature-meadow-cycling-1445700/
-* https://pixabay.com/en/dirt-bike-motorcycle-jump-autumn-209489/
 
 == Other Images ==
 
